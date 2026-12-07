@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-08-23T05:45:48.938Z",
+    "generated_at": "2026-12-07T02:21:21.119Z",
     "generator": "scripts/etl/index.ts",
     "spec_version": "1.0.0",
     "license_note": "出典ごとに properties.source_name / source_url を参照"
@@ -50,7 +50,7 @@
       "used_for": [
         "駐輪場の位置・収容台数"
       ],
-      "record_count": 63
+      "record_count": 36
     },
     {
       "id": "DS-4a",
@@ -106,7 +106,7 @@
       "used_for": [
         "駐輪場の位置・料金・利用時間"
       ],
-      "record_count": 27
+      "record_count": 0
     },
     {
       "id": "DS-7",
@@ -120,7 +120,7 @@
       "used_for": [
         "二輪車駐車場の位置・料金"
       ],
-      "record_count": 5
+      "record_count": 0
     },
     {
       "id": "DS-10",
